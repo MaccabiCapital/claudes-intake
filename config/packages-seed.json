@@ -1,0 +1,135 @@
+{
+  "B1": {
+    "category": "branding",
+    "name": "Brand Foundation",
+    "short_description": "Logo, color system, typography",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Complete brand identity build covering primary/secondary logo lockups, color tokens, typography hierarchy, and a one-page mini guide.",
+    "default_price": 2500
+  },
+  "B2": {
+    "category": "branding",
+    "name": "Brand Refresh",
+    "short_description": "Refinement of an existing brand system",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Audit and refinement of an existing brand: tightened logo, expanded palette, updated typography, refreshed asset library.",
+    "default_price": 1800
+  },
+  "B3": {
+    "category": "branding",
+    "name": "Brand Guidelines",
+    "short_description": "Comprehensive brand guidelines doc",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Full brand guidelines covering voice, visual rules, do/don't usage, social templates, and print specs.",
+    "default_price": 1500
+  },
+  "W1": {
+    "category": "web",
+    "name": "Landing Page",
+    "short_description": "Single high-converting landing page",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Custom-designed landing page on the client's stack of choice, copywriting included, conversion-optimized.",
+    "default_price": 3500
+  },
+  "W2": {
+    "category": "web",
+    "name": "Marketing Site",
+    "short_description": "5–7 page marketing website",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Multi-page marketing site with CMS, copywriting, integrations, and on-brand UI.",
+    "default_price": 7500
+  },
+  "W3": {
+    "category": "web",
+    "name": "E-commerce Build",
+    "short_description": "Shopify or custom e-com store",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. End-to-end commerce build: product catalog, cart, checkout, payment, transactional email, and analytics.",
+    "default_price": 12000
+  },
+  "W4": {
+    "category": "web",
+    "name": "Web App",
+    "short_description": "Custom web application",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Bespoke web application with auth, database, and core feature set scoped per engagement.",
+    "default_price": 18000
+  },
+  "M1": {
+    "category": "care",
+    "name": "Care Lite",
+    "short_description": "Light-touch maintenance and updates",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Monthly care: minor copy/image updates, uptime monitoring, monthly check-in.",
+    "default_price": 250
+  },
+  "M2": {
+    "category": "care",
+    "name": "Care Standard",
+    "short_description": "Active maintenance + small enhancements",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Monthly care covering updates, security patches, two hours of enhancement work, and reporting.",
+    "default_price": 600
+  },
+  "M3": {
+    "category": "care",
+    "name": "Care Plus",
+    "short_description": "Strategic care + roadmap support",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Premium retainer including all care duties, dedicated PM, monthly strategy session, and four hours of build work.",
+    "default_price": 1200
+  },
+  "G1": {
+    "category": "ghl",
+    "name": "GHL Setup",
+    "short_description": "GoHighLevel account setup + onboarding",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. New GHL sub-account setup, sub-account branding, calendar provisioning, contact import, baseline pipelines.",
+    "default_price": 1500
+  },
+  "G2": {
+    "category": "ghl",
+    "name": "GHL Funnels",
+    "short_description": "Custom funnels and automations",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. 2–3 custom funnels with email/SMS automations, opt-in forms, and CRM stages.",
+    "default_price": 3000
+  },
+  "G3": {
+    "category": "ghl",
+    "name": "GHL Migration",
+    "short_description": "Move from another CRM into GHL",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Full migration: data mapping, contact + opportunity import, automation rebuilds, training session.",
+    "default_price": 4500
+  },
+  "GM1": {
+    "category": "ghl",
+    "name": "GHL Management Lite",
+    "short_description": "Light monthly GHL admin",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Monthly admin: minor tweaks, list hygiene, monthly check-in, basic reporting.",
+    "default_price": 350
+  },
+  "GM2": {
+    "category": "ghl",
+    "name": "GHL Management Standard",
+    "short_description": "Active GHL operations support",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Active management: campaign builds, automation tuning, weekly reporting, two strategy calls/month.",
+    "default_price": 900
+  },
+  "GM3": {
+    "category": "ghl",
+    "name": "GHL Management Plus",
+    "short_description": "Full-stack GHL operating partner",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Full-service GHL operating partner: campaign strategy, builds, reporting, weekly calls.",
+    "default_price": 1800
+  },
+  "C1": {
+    "category": "consulting",
+    "name": "Strategy Sprint",
+    "short_description": "2-week focused strategy engagement",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Two-week intensive: discovery, audit, prioritization, and a written roadmap.",
+    "default_price": 4000
+  },
+  "C2": {
+    "category": "consulting",
+    "name": "Fractional Operator",
+    "short_description": "Monthly fractional leadership support",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Monthly retainer: weekly call, async support, KPI tracking, hands-on operating help.",
+    "default_price": 3500
+  },
+  "C3": {
+    "category": "consulting",
+    "name": "Advisory",
+    "short_description": "Light-touch advisory engagement",
+    "full_description": "PLACEHOLDER — awaiting Rishon's content. Monthly advisory: 1–2 calls per month, async email/Slack support, no implementation.",
+    "default_price": 1500
+  }
+}
